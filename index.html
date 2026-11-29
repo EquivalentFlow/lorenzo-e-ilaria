@@ -1,18 +1,32 @@
 <!doctype html>
 <html lang="it">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lorenzo e Ilaria — 5 giugno 2027</title>
-<meta name="description" content="Ci sposiamo! Vi aspettiamo il 5 giugno 2027 alle 17.00 a Palazzo Barbieri, Sala Arazzi, Verona. Ricevimento all’Hotel Due Torri alle 18.30.">
+<meta name="description" content="Il matrimonio di Lorenzo e Ilaria, sabato 5 giugno 2027 a Verona.">
 <meta name="theme-color" content="#f8f7f2">
-<meta property="og:title" content="Lorenzo e Ilaria — Ci sposiamo!">
-<meta property="og:description" content="5 giugno 2027 · Verona. Tutte le informazioni per festeggiare insieme.">
-<meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
-<link rel="icon" href="assets/simbolo.png"><link rel="stylesheet" href="styles.css?v=alegreya-sc-6">
+<meta property="og:title" content="Lorenzo e Ilaria — 5 giugno 2027">
+<meta property="og:description" content="Il matrimonio di Lorenzo e Ilaria, sabato 5 giugno 2027 a Verona.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<link rel="icon" href="assets/simbolo.png">
+<link rel="stylesheet" href="styles.css?v=guest-info-1">
+<link rel="alternate" hreflang="en" href="wedding-en.html">
 </head>
 <body>
-<a class="skip" href="#programma">Vai al programma</a>
-<header class="topbar"><a class="monogram" href="#inizio" aria-label="Lorenzo e Ilaria, inizio">L + I</a><a href="#programma">Il programma <span aria-hidden="true">↗</span></a></header>
+<a class="skip" href="#inizio">Vai al contenuto</a>
+<header class="topbar">
+  <a class="monogram" href="./" aria-label="Lorenzo e Ilaria, il matrimonio">L + I</a>
+  <nav class="site-nav" aria-label="Navigazione principale">
+    <a href="#programma">Programma</a>
+      <a href="#come-arrivare">Come arrivare</a>
+      <a href="#rsvp">RSVP</a>
+      <a href="#regalo">Regalo di nozze</a>
+      <a href="cena-di-benvenuto.html">Cena di benvenuto</a>
+    <a class="language" href="wedding-en.html" lang="en" hreflang="en">English</a>
+  </nav>
+</header>
 <main id="inizio">
 <section class="hero" aria-labelledby="nomi">
 <p class="eyebrow">Ci sposiamo!</p>
@@ -29,7 +43,55 @@
 </div>
 <a class="calendar" href="matrimonio.ics" download>Aggiungi al calendario <span aria-hidden="true">＋</span></a>
 </section>
-<section class="rsvp" aria-labelledby="rsvp-title"><p class="eyebrow">Ci sarete?</p><h2 id="rsvp-title">Vi aspettiamo.</h2><p>Le informazioni per confermare la presenza<br class="desktop"> saranno disponibili qui.</p></section>
+<section class="guest-section" id="rsvp" aria-labelledby="rsvp-title">
+  <h2 id="rsvp-title">RSVP</h2>
+  <p>Fateci sapere se potrete festeggiare con noi. Compilate un modulo per ogni ospite.</p>
+  <p id="rsvp-status" class="form-note">Il modulo è in anteprima. Le risposte non vengono inviate.</p>
+  <form class="rsvp-form" aria-describedby="rsvp-status" onsubmit="return false">
+    <label>Nome e cognome<input type="text" autocomplete="name" required></label>
+    <label>Partecipazione<select required>
+      <option value="">Seleziona una risposta</option>
+      <option value="yes">Sì, ci sarò</option>
+      <option value="no">No, non potrò esserci</option>
+    </select></label>
+    <fieldset>
+      <legend>Cena del ricevimento</legend>
+      <label>Preferenza per il menù<select>
+        <option value="">Seleziona se parteciperai alla cena</option>
+        <option value="standard">Menù standard</option>
+        <option value="vegetarian">Opzione vegetariana</option>
+        <option value="vegan">Opzione vegana</option>
+      </select></label>
+      <label>Allergie, intolleranze e allergeni da evitare<textarea rows="3"></textarea></label>
+    </fieldset>
+    <button class="site-action" type="submit" disabled>Invia la risposta</button>
+  </form>
+</section>
+<section class="guest-section" id="come-arrivare" aria-labelledby="come-arrivare-title">
+  <h2 id="come-arrivare-title">Come arrivare</h2>
+  <div class="guest-grid">
+    <div>
+      <h3>Parcheggiare per la cerimonia</h3>
+      <p>La cerimonia si tiene a Palazzo Barbieri, in Piazza Bra. Vi consigliamo il Parcheggio Cittadella, a pochi minuti a piedi. Il Parcheggio Arena è un’altra comoda opzione.</p>
+      <ul class="guest-links">
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Parcheggio%20Cittadella%2C%20Piazza%20Cittadella%2C%20Verona">Parcheggio Cittadella · Google Maps</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Parcheggio%20Saba%20Arena%2C%20Verona">Parcheggio Arena · Google Maps</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Dalla cerimonia al ricevimento</h3>
+      <p>Da Palazzo Barbieri all’Hotel Due Torri potrete prendere la navetta che metteremo a disposizione degli ospiti oppure raggiungerci a piedi con una passeggiata di circa 20–25 minuti nel centro storico di Verona.</p>
+      <p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Palazzo%20Barbieri%2C%20Verona&amp;destination=Hotel%20Due%20Torri%2C%20Verona&amp;travelmode=walking">Percorso a piedi · Google Maps</a></p>
+    </div>
+  </div>
+</section>
+<section class="guest-section" id="regalo" aria-labelledby="regalo-title">
+  <h2 id="regalo-title">Regalo di nozze</h2>
+  <p>Festeggiare insieme a voi è il regalo più bello. Se vi fa piacere farci un pensiero, potrete contribuire al nostro viaggio di nozze tramite Re Teodorico Viaggi.</p>
+  <p><a class="site-action" href="https://www.reteodoricoviaggi.it/">Visita Re Teodorico Viaggi</a></p>
+  <p class="form-note">Il link per contribuire al viaggio sarà disponibile qui appena l’agenzia avrà attivato la pagina dedicata.</p>
+</section>
 </main>
 <footer><span>Lorenzo e Ilaria</span><span>05.06.2027 · Verona</span><a href="#inizio" aria-label="Torna all’inizio">↑</a></footer>
-</body></html>
+</body>
+</html>
