@@ -101,8 +101,8 @@ h2{font-size:clamp(31px,4.5vw,55px)}
   .rsvp-form,.rsvp-form label,.rsvp-form select{min-width:0;grid-template-columns:minmax(0,1fr)}
   .rsvp-form fieldset{padding-inline:9px;grid-template-columns:minmax(0,1fr)}
 }
-[data-divisori=punti] :is(.program,.guest-section):before{
-  width:5px;height:5px;border-radius:50%;background:var(--red);box-shadow:-15px 0 #738ac5,15px 0 #738ac5
+:root:not([data-divisori=rombo]) :is(.program,.guest-section):before{
+  width:5px;height:5px;border-radius:50%;background:#738ac5;box-shadow:-15px 0 #738ac5,15px 0 #738ac5
 }
 [data-divisori=rombo] :is(.program,.guest-section):before{
   width:8px;height:8px;background:var(--blue);transform:translate(-50%,-50%) rotate(45deg)
