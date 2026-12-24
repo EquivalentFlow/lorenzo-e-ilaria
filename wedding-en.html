@@ -11,28 +11,23 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <link rel="icon" href="assets/simbolo.png">
-<link rel="stylesheet" href="giugno.css?v=moderna2">
+<link rel="stylesheet" href="giugno.css?v=mobile3">
 <link rel="alternate" hreflang="it" href="./">
-<script>
-const variant = new URLSearchParams(location.search).get('font');
-if (['moderno','classico'].includes(variant)) {
-  document.documentElement.dataset.font = variant;
-  document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('.site-nav a:not([href^="#"])').forEach(link => link.search = '?font='+variant);
-  });
-}
-</script>
+<script defer src="menu.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#inizio">Skip to content</a>
 <header class="topbar">
   
   <nav class="site-nav" aria-label="Main navigation">
+    <button class="toggle" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <div id="links">
     <a href="#programma">Schedule</a>
       <a href="#come-arrivare">Getting there</a>
       <a href="#rsvp">RSVP</a>
       <a href="#regalo">Wedding gift</a>
       <a class="dinner" href="welcome-dinner.html">Welcome dinner <b aria-hidden="true">↗</b></a>
+    </div>
     <a class="language" href="./" lang="it" hreflang="it">Italiano</a>
   </nav>
 </header>

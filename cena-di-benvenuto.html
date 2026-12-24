@@ -11,24 +11,19 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <link rel="icon" href="assets/simbolo.png">
-<link rel="stylesheet" href="giugno.css?v=moderna2">
+<link rel="stylesheet" href="giugno.css?v=mobile3">
 <link rel="alternate" hreflang="en" href="welcome-dinner.html">
-<script>
-const variant = new URLSearchParams(location.search).get('font');
-if (['moderno','classico'].includes(variant)) {
-  document.documentElement.dataset.font = variant;
-  document.addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('.site-nav a:not([href^="#"])').forEach(link => link.search = '?font='+variant);
-  });
-}
-</script>
+<script defer src="menu.js?v=3"></script>
 </head>
 <body>
 <a class="skip" href="#inizio">Vai al contenuto</a>
 <header class="topbar">
   
   <nav class="site-nav" aria-label="Navigazione principale">
+    <button class="toggle" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <div id="links">
     <a href="./">← Il matrimonio</a>
+    </div>
     <a class="language" href="welcome-dinner.html" lang="en" hreflang="en">English</a>
   </nav>
 </header>
