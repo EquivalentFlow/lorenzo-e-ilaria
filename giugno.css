@@ -54,7 +54,7 @@ h1{font-size:clamp(27px,7.8vw,94px);max-width:none;line-height:1.1}
 .pair img:last-child{transform:scaleX(-1)}
 .date{font-size:clamp(19px,2vw,26px);font-weight:600;color:var(--blue)}
 .program,.guest-section{position:relative;padding-block:86px}
-.program:before,.guest-section:before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:144px;height:2px;background:#a6b6d6}
+.program:before,.guest-section:before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(288px,86vw);height:2.5px;background:#a6b6d6}
 h2{font-size:clamp(31px,4.5vw,55px)}
 .event{padding-inline:6px}
 .event p,.event .place{font-size:16px}
@@ -108,3 +108,13 @@ h2{font-size:clamp(31px,4.5vw,55px)}
   width:8px;height:8px;background:var(--blue);transform:translate(-50%,-50%) rotate(45deg)
 }
 [data-divisori=spazio] :is(.program,.guest-section):before{display:none}
+
+.verona{position:relative;width:min(100%,660px);margin:28px auto 0;container-type:inline-size}
+.verona img{width:100%;height:auto;display:block}
+.marker{position:absolute;display:flex;align-items:center;min-height:44px;transform:translateY(-50%);text-decoration:none;font-size:clamp(12px,3.8cqw,20px);font-weight:600;letter-spacing:-.03em;white-space:nowrap;color:var(--blue)}
+.marker span{background:var(--paper);padding:.12em .35em;border-radius:4px}
+.marker:before{content:'';width:3cqw;height:3cqw;background:var(--red);border-radius:50%;box-shadow:0 0 0 .6cqw var(--paper),0 0 0 .9cqw var(--red);margin:0 1.6cqw}
+.palazzo{left:40.57%;top:83.59%}
+.hotel{right:32.23%;top:26.92%;flex-direction:row-reverse}
+.verona+.events{margin-top:32px}
+@media(max-width:700px){.verona{width:110%;margin-left:-5%}}

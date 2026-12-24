@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 390" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<radialGradient id="fade"><stop offset=".69" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="edges"><ellipse cx="300" cy="195" rx="310" ry="206" fill="url(#fade)"/></mask>
+</defs>
+<g mask="url(#edges)">
+<g stroke="#d7dded" stroke-width="2">
+<path d="M25 333L197 235 337 158 389 102 421 49M98 376L219 301 340 177 424 264 535 339M155 389L202 336 257 325 325 273 452 204 569 159M254 404L235 340 180 266 130 234M308 390L254 310 385 206 450 175M11 290L170 205 240 177 324 110 377 22M50 198L148 180 224 127 280 51M22 136L179 95 306 23M98 8L224 127 315 254 386 373M194 15L387 211 500 292M282 4L385 115 452 154M349 11L321 78 258 145 185 183 122 199M478 30L393 99 337 163 427 106 561 57M519 81L348 189 263 263M120 328L180 287 235 372M167 362L131 292 69 227M322 369L440 301 560 302M370 390L438 347 520 331M402 382L299 244 206 105M451 372L327 218 251 114M565 225L397 288 337 328M245 42L201 99 116 147 31 162M184 216L238 291M316 170L451 293M401 138L484 214 592 235M85 360L39 271 136 211M147 119L192 173M495 5L572 160 523 249 586 307"/>
+</g>
+<path stroke="#b4d7f0" stroke-width="25" d="M-5 211C105 248 145 206 179 131S256 38 344 27S437 61 447 124S440 198 482 238S512 327 459 406"/>
+<g stroke="#fffefa" stroke-width="10"><path d="M105 201l12 48M145 149l45 25M374 5l-8 47M422 140l52-6M444 233l42-28M472 319l50 6"/></g>
+<path stroke="#869acb" stroke-width="2.5" d="M105 201l12 48M145 149l45 25M374 5l-8 47M422 140l52-6M444 233l42-28M472 319l50 6"/>
+</g>
+<g stroke="#607bbd" stroke-width="2.4" fill="#fffefa">
+<g transform="translate(255 284) rotate(-12)">
+<path d="M-35 -4v15c0 18 70 18 70 0V-4"/>
+<ellipse cy="-4" rx="35" ry="13"/><ellipse cy="-4" rx="24" ry="7"/>
+<path d="M-29 16v-6q3-6 6 1v8m5 1v-6q4-7 7 0v8m6 0v-7q5-7 9 0v7m6 0v-7q4-7 8-1v6m5-2v-7q4-7 6-1v6"/>
+</g>
+<g transform="translate(-45 10)"><path d="M378 202v-44h-3v-6h5v-17l6-14 6 14v17h5v6h-3v44zm2-66h12m-12 16h12m-9-5v-6m6 6v-6m-15 61h25"/>
+<circle cx="386" cy="170" r="4"/></g>
+</g>
+<g font-family="Georgia,serif" font-size="21" font-style="italic" fill="#526ea9"><text x="146" y="291">Arena</text><text transform="translate(482 126) rotate(78)">Adige</text></g>
+</svg>
