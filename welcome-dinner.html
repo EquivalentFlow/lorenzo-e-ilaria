@@ -5,21 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Welcome dinner · Lorenzo and Ilaria</title>
 <meta name="description" content="Join us for a welcome dinner at Volo Leggero on Friday, 4 June 2027 at 7:00 pm.">
-<meta name="theme-color" content="#f8f7f2">
+<meta name="theme-color" content="#fffdf5">
 <meta property="og:title" content="Welcome dinner">
 <meta property="og:description" content="Join us for a welcome dinner at Volo Leggero on Friday, 4 June 2027 at 7:00 pm.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <link rel="icon" href="assets/simbolo.png">
-<link rel="stylesheet" href="styles-grafico-centrato.css">
+<link rel="stylesheet" href="giugno.css">
 <link rel="alternate" hreflang="it" href="cena-di-benvenuto.html">
+<script>
+const variant = new URLSearchParams(location.search).get('font');
+if (['moderno','classico'].includes(variant)) {
+  document.documentElement.dataset.font = variant;
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.site-nav a:not([href^="#"])').forEach(link => link.search = '?font='+variant);
+  });
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#inizio">Skip to content</a>
 <header class="topbar">
-  <a class="monogram" href="wedding-en.html" aria-label="Lorenzo and Ilaria, the wedding">L + I</a>
+  
   <nav class="site-nav" aria-label="Main navigation">
-    <a href="wedding-en.html">The wedding</a>
+    <a href="wedding-en.html">← The wedding</a>
     <a class="language" href="cena-di-benvenuto.html" lang="it" hreflang="it">Italiano</a>
   </nav>
 </header>
@@ -39,6 +48,6 @@
   </ul>
 </section>
 </main>
-<footer><span>Lorenzo and Ilaria</span><span>05.06.2027 · Verona</span><a href="#inizio" aria-label="Back to top">↑</a></footer>
+
 </body>
 </html>

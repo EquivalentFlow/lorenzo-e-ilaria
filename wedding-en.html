@@ -5,25 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lorenzo and Ilaria — 5 June 2027</title>
 <meta name="description" content="Lorenzo and Ilaria’s wedding, Saturday, 5 June 2027 in Verona.">
-<meta name="theme-color" content="#f8f7f2">
+<meta name="theme-color" content="#fffdf5">
 <meta property="og:title" content="Lorenzo and Ilaria — 5 June 2027">
 <meta property="og:description" content="Lorenzo and Ilaria’s wedding, Saturday, 5 June 2027 in Verona.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <link rel="icon" href="assets/simbolo.png">
-<link rel="stylesheet" href="styles-grafico-centrato.css">
+<link rel="stylesheet" href="giugno.css">
 <link rel="alternate" hreflang="it" href="./">
+<script>
+const variant = new URLSearchParams(location.search).get('font');
+if (['moderno','classico'].includes(variant)) {
+  document.documentElement.dataset.font = variant;
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.site-nav a:not([href^="#"])').forEach(link => link.search = '?font='+variant);
+  });
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#inizio">Skip to content</a>
 <header class="topbar">
-  <a class="monogram" href="wedding-en.html" aria-label="Lorenzo and Ilaria, the wedding">L + I</a>
+  
   <nav class="site-nav" aria-label="Main navigation">
     <a href="#programma">Schedule</a>
       <a href="#come-arrivare">Getting there</a>
       <a href="#rsvp">RSVP</a>
       <a href="#regalo">Wedding gift</a>
-      <a href="welcome-dinner.html">Welcome dinner</a>
+      <a class="dinner" href="welcome-dinner.html">Welcome dinner <b aria-hidden="true">↗</b></a>
     <a class="language" href="./" lang="it" hreflang="it">Italiano</a>
   </nav>
 </header>
@@ -31,15 +40,15 @@
 <section class="hero" aria-labelledby="nomi">
 <p class="eyebrow">We’re getting married!</p>
 <h1 id="nomi">Lorenzo <span class="and">and</span> Ilaria</h1>
-<img class="dog" src="assets/simbolo.png" alt="A little hand-drawn smiling dog" width="370" height="370">
+<div class="pair" aria-hidden="true"><img src="assets/simbolo.png" alt=""><svg viewBox="0 0 32 30"><path d="M16 28C11 23 0 15 1 8S12 -2 16 7C22 -4 33 2 31 11Q29 18 16 28Z"/></svg><img src="assets/simbolo.png" alt=""></div>
 <p class="date">5 June 2027</p>
-<a class="down" href="#programma" aria-label="See the schedule"><span aria-hidden="true">↓</span></a>
+
 </section>
 <section class="program" id="programma" aria-labelledby="giornata">
 <div class="section-heading"><p class="eyebrow">Saturday, 5 June 2027</p><h2 id="giornata">Wedding day</h2></div>
 <div class="events">
-<article class="event"><p class="time">01 <span>5:00 pm</span></p><h3>Ceremony</h3><p class="place">Palazzo Barbieri</p><p>Sala Arazzi<br>Verona</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Palazzo+Barbieri+Verona" target="_blank" rel="noopener noreferrer">Open map <span aria-hidden="true">↗</span></a></article>
-<article class="event"><p class="time">02 <span>6:30 pm</span></p><h3>Reception</h3><p class="place">Hotel Due Torri</p><p>Verona</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Due+Torri+Verona" target="_blank" rel="noopener noreferrer">Open map <span aria-hidden="true">↗</span></a></article>
+<article class="event"><p class="time"><span>5:00 pm</span></p><h3>Ceremony</h3><p class="place">Palazzo Barbieri</p><p>Sala Arazzi<br>Verona</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Palazzo+Barbieri+Verona" target="_blank" rel="noopener noreferrer">Open map <span aria-hidden="true">↗</span></a></article>
+<article class="event"><p class="time"><span>6:30 pm</span></p><h3>Reception</h3><p class="place">Hotel Due Torri</p><p>Verona</p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Due+Torri+Verona" target="_blank" rel="noopener noreferrer">Open map <span aria-hidden="true">↗</span></a></article>
 </div>
 <a class="calendar" href="matrimonio.ics" download>Add to calendar <span aria-hidden="true">＋</span></a>
 </section>
@@ -92,6 +101,6 @@
   <p class="form-note">The contribution link will appear here once the agency has set up our page.</p>
 </section>
 </main>
-<footer><span>Lorenzo and Ilaria</span><span>05.06.2027 · Verona</span><a href="#inizio" aria-label="Back to top">↑</a></footer>
+
 </body>
 </html>
