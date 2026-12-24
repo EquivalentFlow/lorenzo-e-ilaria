@@ -1,0 +1,14 @@
+.pair .bow{position:relative;display:flex}
+.bow::after{content:"🎀";position:absolute;left:36%;top:10%;transform:translate(-50%,-50%) rotate(14deg);font:clamp(22px,3vw,36px)/1 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+#guests{display:grid;gap:24px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.rsvp-form .person{border:0;padding:0;grid-template-columns:minmax(0,1fr)}
+.rsvp-form .person>legend{color:var(--blue);font-weight:700;margin:0 auto 10px}
+.rsvp-form .person:only-child>legend{position:absolute;clip-path:inset(50%)}
+.rsvp-form [name=count]{width:100px;margin:auto}
+.rsvp-form .person:disabled{opacity:.65}
+#rsvp-status{color:var(--blue);font-weight:600}
+.stepper{display:flex;align-items:center;justify-content:center;gap:12px}
+.stepper button{border:1px solid #abb9d3;border-radius:50%;width:44px;height:44px;font:inherit;font-size:22px;color:var(--blue);background:transparent;cursor:pointer}
+.stepper button:disabled{opacity:.5}
+.stepper #count{width:64px;appearance:textfield}
+#count::-webkit-inner-spin-button,#count::-webkit-outer-spin-button{appearance:none}

@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="giugno.css?v=parking9">
 <link rel="alternate" hreflang="it" href="./">
 <script defer src="menu.js?v=3"></script>
+<link rel="stylesheet" href="ospiti.css">
 </head>
 <body>
 <a class="skip" href="#inizio">Skip to content</a>
@@ -25,7 +26,7 @@
     <a href="#programma">Schedule</a>
       <a href="#come-arrivare">Getting there</a>
       <a href="#rsvp">RSVP</a>
-      <a href="#regalo">Wedding gift</a>
+      <a href="#regalo">Our honeymoon</a>
       <a class="dinner" href="welcome-dinner.html">Welcome dinner <b aria-hidden="true">↗</b></a>
     </div>
     <a class="language" href="./" lang="it" hreflang="it">Italiano</a>
@@ -35,7 +36,7 @@
 <section class="hero" aria-labelledby="nomi">
 <p class="eyebrow">We’re getting married!</p>
 <h1 id="nomi">Lorenzo <span class="and">and</span> Ilaria</h1>
-<div class="pair" aria-hidden="true"><img src="assets/simbolo.png" alt=""><img src="assets/simbolo.png" alt=""></div>
+<div class="pair" aria-hidden="true"><img src="assets/simbolo.png" alt=""><span class="bow"><img src="assets/simbolo.png" alt=""></span></div>
 <p class="date">5 June 2027</p>
 
 </section>
@@ -58,14 +59,19 @@
 </section>
 <section class="guest-section" id="rsvp" aria-labelledby="rsvp-title">
   <h2 id="rsvp-title">RSVP</h2>
-  <p>Let us know if you can celebrate with us. Please fill in one form per guest.</p>
+  <p>Let us know if you can celebrate with us. You can reply for yourself and the people coming with you.</p>
   <p class="form-note">We’ll use your reply to plan the wedding. Details of allergies and intolerances are optional and help us arrange dinner.</p>
   <form class="rsvp-form" aria-describedby="rsvp-status" method="post">
+    <label for="count">How many people are you replying for?</label>
+    <div class="stepper"><button type="button" aria-label="One fewer guest">−</button><input id="count" type="number" min="1" max="50" step="1" value="1" name="count" required inputmode="numeric"><button type="button" aria-label="One more guest">+</button></div>
+    <div id="guests"></div>
+    <template id="person">
+    <fieldset class="person"><legend></legend>
     <label>Full name<input name="guest" maxlength="120" pattern=".*\S.*" type="text" autocomplete="name" required></label>
     <label>Attendance<select name="attend" required>
       <option value="">Select an answer</option>
-      <option value="yes">Yes, I’ll be there</option>
-      <option value="no">No, I can’t make it</option>
+      <option value="yes">Attending</option>
+      <option value="no">Not attending</option>
     </select></label>
     <fieldset hidden disabled style="display:none">
       <legend>Reception dinner</legend>
@@ -77,13 +83,15 @@
       </select></label>
       <label>Allergies, intolerances and allergens to avoid<textarea name="notes" maxlength="500" rows="3"></textarea></label>
     </fieldset>
+    </fieldset>
+    </template>
     <input hidden name="website" tabindex="-1" autocomplete="off">
     <button class="site-action" type="submit" disabled>Send RSVP</button>
   </form>
   <p id="rsvp-status" role="status" tabindex="-1" style="margin-top:1em"></p>
-  <button type="button" class="site-action" id="another" style="display:none">Reply for another guest</button>
+  <button type="button" class="site-action" id="another" style="display:none">Send another reply</button>
   <noscript>Please enable JavaScript to send your reply.</noscript>
-  <script defer src="rsvp.js"></script>
+  <script defer src="ospiti.js"></script>
 </section>
 <section class="guest-section" id="come-arrivare" aria-labelledby="come-arrivare-title">
   <h2 id="come-arrivare-title">Getting there</h2>
@@ -105,7 +113,7 @@
   </div>
 </section>
 <section class="guest-section" id="regalo" aria-labelledby="regalo-title">
-  <h2 id="regalo-title">Wedding gift</h2>
+  <h2 id="regalo-title">Our honeymoon</h2>
   <p>Celebrating with you is the best gift we could ask for. If you’d like to give us something, you’ll be able to contribute to our honeymoon through Re Teodorico Viaggi.</p>
   <p><a class="site-action" href="https://www.reteodoricoviaggi.it/">Visit Re Teodorico Viaggi</a></p>
   <p class="form-note">The contribution link will appear here once the agency has set up our page.</p>

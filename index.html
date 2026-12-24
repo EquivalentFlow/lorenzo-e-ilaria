@@ -14,6 +14,7 @@
 <link rel="stylesheet" href="giugno.css?v=parking9">
 <link rel="alternate" hreflang="en" href="wedding-en.html">
 <script defer src="menu.js?v=3"></script>
+<link rel="stylesheet" href="ospiti.css">
 </head>
 <body>
 <a class="skip" href="#inizio">Vai al contenuto</a>
@@ -25,7 +26,7 @@
     <a href="#programma">Programma</a>
       <a href="#come-arrivare">Come arrivare</a>
       <a href="#rsvp">RSVP</a>
-      <a href="#regalo">Regalo di nozze</a>
+      <a href="#regalo">Il nostro viaggio</a>
       <a class="dinner" href="cena-di-benvenuto.html">Cena di benvenuto <b aria-hidden="true">↗</b></a>
     </div>
     <a class="language" href="wedding-en.html" lang="en" hreflang="en">English</a>
@@ -35,7 +36,7 @@
 <section class="hero" aria-labelledby="nomi">
 <p class="eyebrow">Ci sposiamo!</p>
 <h1 id="nomi">Lorenzo <span class="and">e</span> Ilaria</h1>
-<div class="pair" aria-hidden="true"><img src="assets/simbolo.png" alt=""><img src="assets/simbolo.png" alt=""></div>
+<div class="pair" aria-hidden="true"><img src="assets/simbolo.png" alt=""><span class="bow"><img src="assets/simbolo.png" alt=""></span></div>
 <p class="date">5 giugno 2027</p>
 
 </section>
@@ -58,14 +59,19 @@
 </section>
 <section class="guest-section" id="rsvp" aria-labelledby="rsvp-title">
   <h2 id="rsvp-title">RSVP</h2>
-  <p>Fateci sapere se potrete festeggiare con noi. Compilate un modulo per ogni ospite.</p>
+  <p>Fateci sapere se potrete festeggiare con noi. Puoi rispondere per te e per chi ti accompagna.</p>
   <p class="form-note">Useremo le risposte per organizzare il matrimonio. Le informazioni su allergie e intolleranze sono facoltative e servono alla preparazione della cena.</p>
   <form class="rsvp-form" aria-describedby="rsvp-status" method="post">
+    <label for="count">Per quante persone rispondi?</label>
+    <div class="stepper"><button type="button" aria-label="Una persona in meno">−</button><input id="count" type="number" min="1" max="50" step="1" value="1" name="count" required inputmode="numeric"><button type="button" aria-label="Una persona in più">+</button></div>
+    <div id="guests"></div>
+    <template id="person">
+    <fieldset class="person"><legend></legend>
     <label>Nome e cognome<input name="guest" maxlength="120" pattern=".*\S.*" type="text" autocomplete="name" required></label>
     <label>Partecipazione<select name="attend" required>
       <option value="">Seleziona una risposta</option>
-      <option value="yes">Sì, ci sarò</option>
-      <option value="no">No, non potrò esserci</option>
+      <option value="yes">Sì, partecipa</option>
+      <option value="no">No, non partecipa</option>
     </select></label>
     <fieldset hidden disabled style="display:none">
       <legend>Cena del ricevimento</legend>
@@ -77,13 +83,15 @@
       </select></label>
       <label>Allergie, intolleranze e allergeni da evitare<textarea name="notes" maxlength="500" rows="3"></textarea></label>
     </fieldset>
+    </fieldset>
+    </template>
     <input hidden name="website" tabindex="-1" autocomplete="off">
     <button class="site-action" type="submit" disabled>Invia la risposta</button>
   </form>
   <p id="rsvp-status" role="status" tabindex="-1" style="margin-top:1em"></p>
-  <button type="button" class="site-action" id="another" style="display:none">Rispondi per un altro ospite</button>
+  <button type="button" class="site-action" id="another" style="display:none">Invia un’altra risposta</button>
   <noscript>Attiva JavaScript per inviare la risposta.</noscript>
-  <script defer src="rsvp.js"></script>
+  <script defer src="ospiti.js"></script>
 </section>
 <section class="guest-section" id="come-arrivare" aria-labelledby="come-arrivare-title">
   <h2 id="come-arrivare-title">Come arrivare</h2>
@@ -105,7 +113,7 @@
   </div>
 </section>
 <section class="guest-section" id="regalo" aria-labelledby="regalo-title">
-  <h2 id="regalo-title">Regalo di nozze</h2>
+  <h2 id="regalo-title">Il nostro viaggio</h2>
   <p>Festeggiare insieme a voi è il regalo più bello. Se vi fa piacere farci un pensiero, potrete contribuire al nostro viaggio di nozze tramite Re Teodorico Viaggi.</p>
   <p><a class="site-action" href="https://www.reteodoricoviaggi.it/">Visita Re Teodorico Viaggi</a></p>
   <p class="form-note">Il link per contribuire al viaggio sarà disponibile qui appena l’agenzia avrà attivato la pagina dedicata.</p>
