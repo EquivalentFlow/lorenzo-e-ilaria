@@ -1,5 +1,4 @@
 .pair .bow{position:relative;display:flex}
-.bow::after{content:"🎀";position:absolute;left:36%;top:10%;transform:translate(-50%,-50%) rotate(14deg);font:clamp(22px,3vw,36px)/1 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
 #guests{display:grid;gap:24px;min-width:0;grid-template-columns:minmax(0,1fr)}
 .rsvp-form .person{border:0;padding:0;grid-template-columns:minmax(0,1fr)}
 .rsvp-form .person>legend{color:var(--blue);font-weight:700;margin:0 auto 10px}
