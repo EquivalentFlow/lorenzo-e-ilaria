@@ -1,0 +1,50 @@
+/* Anteprime su richiesta */
+html[data-stile] main>section+section:before{display:none}
+html[data-stile] main{overflow:clip}
+html[data-stile] main>section+section{isolation:isolate}
+html[data-stile] main>section+section:after{content:"";position:absolute;z-index:-1;pointer-events:none;left:50%;transform:translateX(-50%);top:0}
+
+/* Editoriale */
+html[data-stile=editoriale] main>section+section{border-top:1px solid #9aaccb;text-align:left;padding-block:52px 74px;padding-inline:0}
+[data-stile=editoriale] .section-heading{text-align:left}
+[data-stile=editoriale] .section-heading .eyebrow{margin-bottom:8px}
+[data-stile=editoriale] .events{margin-top:42px}
+[data-stile=editoriale] .event{padding-inline:0}
+[data-stile=editoriale] .time{justify-content:flex-start}
+[data-stile=editoriale] .guest-section p{margin-left:0}
+[data-stile=editoriale] .guest-section h2{font-size:clamp(32px,3.8vw,48px)}
+[data-stile=editoriale] .credit{display:block;text-align:center}
+[data-stile=editoriale] .guest-grid,[data-stile=editoriale] .rsvp-form{margin:0}
+[data-stile=editoriale] .rsvp-form{margin-top:24px}
+@media(min-width:801px){
+  [data-stile=editoriale] main>section+section{max-width:min(86%,980px)}
+  [data-stile=editoriale] .guest-section{display:grid;grid-template-columns:36% minmax(0,1fr);column-gap:5%;align-items:start}
+  [data-stile=editoriale] .guest-section>*{grid-column:2}
+  [data-stile=editoriale] .guest-section>h2{grid-column:1;grid-row:1/5}
+  [data-stile=editoriale] .events{gap:36px}
+}
+@media(max-width:800px){
+  html[data-stile=editoriale] main>section+section{padding-block:36px 50px}
+  [data-stile=editoriale] .events{margin-top:30px}
+}
+/* Fasce */
+html[data-stile=fasce] main>section:nth-child(even):after{width:100vw;bottom:0;background:#eef3fc}
+[data-stile=fasce] .guest-grid{gap:42px}
+@media(min-width:850px){
+  [data-stile=fasce] .guest-grid{grid-template-columns:1fr 1fr;text-align:left}
+}
+/* Ponte Pietra */
+html[data-stile=verona] main>section+section:after{
+ width:152px;height:50px;top:-25px;
+ background:center/contain no-repeat url("ponte.svg")
+}
+/* Archi */
+html[data-stile=archi] main>section+section:after{
+ width:130vw;bottom:0;top:-32px;border-radius:50% 50% 0 0 / 66px 66px 0 0;background:var(--paper)
+}
+html[data-stile=archi] main>section:nth-child(even):after{background:#e8effb}
+html[data-stile=archi] main>section:nth-child(4):after{background:#fcece5}
+html[data-stile=archi] main>section{padding-bottom:clamp(90px,9vw,135px)}
+@media(max-width:700px){
+ html[data-stile=archi] main>section+section:after{top:-18px;border-radius:50% 50% 0 0 / 38px 38px 0 0}
+}

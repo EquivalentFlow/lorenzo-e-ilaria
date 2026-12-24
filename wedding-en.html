@@ -13,6 +13,19 @@
 <link rel="icon" href="assets/simbolo.png">
 <link rel="stylesheet" href="giugno.css?v=parking9">
 <link rel="alternate" hreflang="it" href="./">
+<script>
+const layout = new URLSearchParams(location.search).get('stile');
+if (['editoriale','fasce','verona','archi'].includes(layout)) {
+  document.documentElement.dataset.stile=layout;
+  const css=document.createElement('link');
+  css.rel='stylesheet';css.href='sezioni.css';document.head.append(css);
+  document.addEventListener('DOMContentLoaded',()=>{
+    document.querySelectorAll('.site-nav a:not([href^="#"])').forEach(a=>{
+      const url=new URL(a.href);url.searchParams.set('stile',layout);a.href=url;
+    });
+  });
+}
+</script>
 <script defer src="menu.js?v=3"></script>
 <link rel="stylesheet" href="ospiti.css?v=nomi3">
 </head>
