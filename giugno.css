@@ -54,7 +54,7 @@ h1{font-size:clamp(27px,7.8vw,94px);max-width:none;line-height:1.1}
 .pair img:last-child{transform:scaleX(-1)}
 .date{font-size:clamp(19px,2vw,26px);font-weight:600;color:var(--blue)}
 .program,.guest-section{position:relative;padding-block:86px}
-.program:before,.guest-section:before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:120px;height:1px;background:#a6b6d6}
+.program:before,.guest-section:before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:144px;height:2px;background:#a6b6d6}
 h2{font-size:clamp(31px,4.5vw,55px)}
 .event{padding-inline:6px}
 .event p,.event .place{font-size:16px}
