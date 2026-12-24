@@ -17,3 +17,8 @@
 #nomi .and{letter-spacing:normal}
 
 #nomi .and.plus{font:500 .78em/1 'Space Grotesk',sans-serif;color:var(--red);vertical-align:.045em}
+
+@media(max-width:700px){
+  #nomi{font-size:min(8.9vw,40px)}
+  html:lang(en) #nomi{font-size:min(8.3vw,40px)}
+}
