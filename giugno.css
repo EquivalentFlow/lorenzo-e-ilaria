@@ -114,9 +114,17 @@ h2{font-size:clamp(31px,4.5vw,55px)}
 .marker{position:absolute;display:flex;align-items:center;min-height:44px;transform:translate(-50%,-50%);width:44px;justify-content:center;text-decoration:none;font-size:clamp(12px,3.8cqw,20px);font-weight:600;letter-spacing:-.03em;white-space:nowrap;color:var(--blue)}
 .marker span{position:absolute;left:calc(50% + 3cqw);background:var(--paper);padding:.12em .35em;border-radius:4px}
 .marker:before{content:'';width:3cqw;height:3cqw;background:var(--red);border-radius:50%;box-shadow:0 0 0 .6cqw var(--paper),0 0 0 .9cqw var(--red);flex:none}
-.palazzo{left:37.708984%;top:84.62307%}
-.hotel{left:61.992448%;top:34.392057%;flex-direction:row-reverse}
+.palazzo{left:37.708984%;top:70.90041%}
+.hotel{left:61.992448%;top:28.814966%;flex-direction:row-reverse}
 .hotel span{left:auto;right:calc(50% + 3cqw)}
 .credit{display:inline-block;font-size:11px;color:#516484;text-underline-offset:3px}
 .credit+.events{margin-top:32px}
 @media(max-width:700px){.verona{width:110%;margin-left:-5%}}
+
+.parking{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:clamp(24px,6cqw,38px);aspect-ratio:1;text-decoration:none;color:var(--blue);font-size:clamp(11px,3cqw,16px);font-weight:600}
+.parking b{background:var(--blue);color:white;display:grid;place-items:center;width:clamp(17px,4cqw,26px);aspect-ratio:1;border-radius:22%;box-shadow:0 0 0 2px var(--paper);font:700 1.05em/1 'DM Sans',sans-serif}
+.parking span{position:absolute;right:100%;padding:0 .24em;background:var(--paper);border-radius:3px}
+.cittadella{left:32.880292%;top:78.501581%}
+.arena{left:29.173528%;top:86.971839%}
+.giulietta{left:52.97606%;top:91.602254%}
+.giulietta span{right:auto;left:100%}
