@@ -59,26 +59,31 @@
 <section class="guest-section" id="rsvp" aria-labelledby="rsvp-title">
   <h2 id="rsvp-title">RSVP</h2>
   <p>Fateci sapere se potrete festeggiare con noi. Compilate un modulo per ogni ospite.</p>
-  <p id="rsvp-status" class="form-note">Il modulo è in anteprima. Le risposte non vengono inviate.</p>
-  <form class="rsvp-form" aria-describedby="rsvp-status" onsubmit="return false">
-    <label>Nome e cognome<input type="text" autocomplete="name" required></label>
-    <label>Partecipazione<select required>
+  <p class="form-note">Useremo le risposte per organizzare il matrimonio. Le informazioni su allergie e intolleranze sono facoltative e servono alla preparazione della cena.</p>
+  <form class="rsvp-form" aria-describedby="rsvp-status" method="post">
+    <label>Nome e cognome<input name="guest" maxlength="120" pattern=".*\S.*" type="text" autocomplete="name" required></label>
+    <label>Partecipazione<select name="attend" required>
       <option value="">Seleziona una risposta</option>
       <option value="yes">Sì, ci sarò</option>
       <option value="no">No, non potrò esserci</option>
     </select></label>
-    <fieldset>
+    <fieldset hidden disabled style="display:none">
       <legend>Cena del ricevimento</legend>
-      <label>Preferenza per il menù<select>
-        <option value="">Seleziona se parteciperai alla cena</option>
+      <label>Preferenza per il menù<select name="menu" required>
+        <option value="">Scegli il menù</option>
         <option value="standard">Menù standard</option>
         <option value="vegetarian">Opzione vegetariana</option>
         <option value="vegan">Opzione vegana</option>
       </select></label>
-      <label>Allergie, intolleranze e allergeni da evitare<textarea rows="3"></textarea></label>
+      <label>Allergie, intolleranze e allergeni da evitare<textarea name="notes" maxlength="500" rows="3"></textarea></label>
     </fieldset>
+    <input hidden name="website" tabindex="-1" autocomplete="off">
     <button class="site-action" type="submit" disabled>Invia la risposta</button>
   </form>
+  <p id="rsvp-status" role="status" tabindex="-1" style="margin-top:1em"></p>
+  <button type="button" class="site-action" id="another" style="display:none">Rispondi per un altro ospite</button>
+  <noscript>Attiva JavaScript per inviare la risposta.</noscript>
+  <script defer src="rsvp.js"></script>
 </section>
 <section class="guest-section" id="come-arrivare" aria-labelledby="come-arrivare-title">
   <h2 id="come-arrivare-title">Come arrivare</h2>

@@ -59,26 +59,31 @@
 <section class="guest-section" id="rsvp" aria-labelledby="rsvp-title">
   <h2 id="rsvp-title">RSVP</h2>
   <p>Let us know if you can celebrate with us. Please fill in one form per guest.</p>
-  <p id="rsvp-status" class="form-note">This form is a preview. Responses are not sent.</p>
-  <form class="rsvp-form" aria-describedby="rsvp-status" onsubmit="return false">
-    <label>Full name<input type="text" autocomplete="name" required></label>
-    <label>Attendance<select required>
+  <p class="form-note">We’ll use your reply to plan the wedding. Details of allergies and intolerances are optional and help us arrange dinner.</p>
+  <form class="rsvp-form" aria-describedby="rsvp-status" method="post">
+    <label>Full name<input name="guest" maxlength="120" pattern=".*\S.*" type="text" autocomplete="name" required></label>
+    <label>Attendance<select name="attend" required>
       <option value="">Select an answer</option>
       <option value="yes">Yes, I’ll be there</option>
       <option value="no">No, I can’t make it</option>
     </select></label>
-    <fieldset>
+    <fieldset hidden disabled style="display:none">
       <legend>Reception dinner</legend>
-      <label>Meal preference<select>
-        <option value="">Select if you’ll attend dinner</option>
+      <label>Meal preference<select name="menu" required>
+        <option value="">Choose a menu</option>
         <option value="standard">Standard menu</option>
         <option value="vegetarian">Vegetarian option</option>
         <option value="vegan">Vegan option</option>
       </select></label>
-      <label>Allergies, intolerances and allergens to avoid<textarea rows="3"></textarea></label>
+      <label>Allergies, intolerances and allergens to avoid<textarea name="notes" maxlength="500" rows="3"></textarea></label>
     </fieldset>
+    <input hidden name="website" tabindex="-1" autocomplete="off">
     <button class="site-action" type="submit" disabled>Send RSVP</button>
   </form>
+  <p id="rsvp-status" role="status" tabindex="-1" style="margin-top:1em"></p>
+  <button type="button" class="site-action" id="another" style="display:none">Reply for another guest</button>
+  <noscript>Please enable JavaScript to send your reply.</noscript>
+  <script defer src="rsvp.js"></script>
 </section>
 <section class="guest-section" id="come-arrivare" aria-labelledby="come-arrivare-title">
   <h2 id="come-arrivare-title">Getting there</h2>
