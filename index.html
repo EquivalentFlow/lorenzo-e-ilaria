@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it">
+<html data-stile="archi" lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,19 +13,8 @@
 <link rel="icon" href="assets/simbolo.png">
 <link rel="stylesheet" href="giugno.css?v=parking9">
 <link rel="alternate" hreflang="en" href="wedding-en.html">
-<script>
-const layout = new URLSearchParams(location.search).get('stile');
-if (['editoriale','fasce','verona','archi'].includes(layout)) {
-  document.documentElement.dataset.stile=layout;
-  const css=document.createElement('link');
-  css.rel='stylesheet';css.href='sezioni.css';document.head.append(css);
-  document.addEventListener('DOMContentLoaded',()=>{
-    document.querySelectorAll('.site-nav a:not([href^="#"])').forEach(a=>{
-      const url=new URL(a.href);url.searchParams.set('stile',layout);a.href=url;
-    });
-  });
-}
-</script>
+<link rel="stylesheet" href="sezioni.css">
+<link rel="stylesheet" href="lingue.css">
 <script defer src="menu.js?v=3"></script>
 <link rel="stylesheet" href="ospiti.css?v=nomi3">
 </head>
@@ -42,7 +31,7 @@ if (['editoriale','fasce','verona','archi'].includes(layout)) {
       <a href="#regalo">Il nostro viaggio</a>
       <a class="dinner" href="cena-di-benvenuto.html">Cena di benvenuto <b aria-hidden="true">↗</b></a>
     </div>
-    <a class="language" href="wedding-en.html" lang="en" hreflang="en">English</a>
+    <div class="languages"><a class="language" lang="en" hreflang="en" href="wedding-en.html">English</a><a class="language" lang="vec" hreflang="vec" href="veneto.html">Veneto</a><a class="language" lang="it-x-ancona" hreflang="it-x-ancona" href="anconetano.html">Anconetano</a></div>
   </nav>
 </header>
 <main id="inizio">
