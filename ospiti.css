@@ -11,5 +11,7 @@
 .stepper button:disabled{opacity:.5}
 .stepper #count{width:64px;appearance:textfield}
 #count::-webkit-inner-spin-button,#count::-webkit-outer-spin-button{appearance:none}
-#nomi{font-size:clamp(24px,7vw,84px);font-variant-caps:small-caps;letter-spacing:.025em}
-#nomi .and{font-variant-caps:normal;letter-spacing:normal}
+#nomi{font-size:clamp(23px,6.6vw,78px);letter-spacing:-.012em}
+#nomi .name{text-transform:uppercase}
+#nomi .name span{font-size:.91em;letter-spacing:.01em}
+#nomi .and{letter-spacing:normal}
