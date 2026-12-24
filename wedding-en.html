@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="giugno.css?v=parking9">
 <link rel="alternate" hreflang="it" href="./">
 <script defer src="menu.js?v=3"></script>
-<link rel="stylesheet" href="ospiti.css?v=nomi2">
+<link rel="stylesheet" href="ospiti.css?v=nomi3">
 </head>
 <body>
 <a class="skip" href="#inizio">Skip to content</a>
@@ -120,5 +120,13 @@
 </section>
 </main>
 
+<script>
+if(new URLSearchParams(location.search).get('titolo')==='plus'){
+  const joiner=document.querySelector('#nomi .and');
+  joiner.textContent='+';
+  joiner.classList.add('plus');
+  document.querySelector('.language').search='?titolo=plus';
+}
+</script>
 </body>
 </html>
